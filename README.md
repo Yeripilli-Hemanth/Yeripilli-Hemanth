@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi 👋 I'm Yeripilli Hemanth
 
-<!--
-**Yeripilli-Hemanth/Yeripilli-Hemanth** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Aspiring Computer Science & AI Engineer
 
-Here are some ideas to get you started:
+📍 Visakhapatnam, Andhra Pradesh, India
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently Learning
+- Python
+- Git & GitHub
+- Data Structures (Soon)
+
+## Projects
+🌐 Personal Website
+
+🧮 Calculator
+
+🎮 Millionaire Quiz Game
+
+📄 PDF Merger
+
+## Goal
+
+To become a Software Engineer specializing in Artificial Intelligence and build technology that solves real-world problems.
+
+## Connect with me
+
+📧 myminecrafts0987654321@gmail.com
+
+💼 LinkedIn www.linkedin.com/in/yeripilli-hemanth-19935b387
+
+🌐 Portfolio first-git-of-hemanth.netlify.app
