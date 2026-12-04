@@ -7,7 +7,7 @@
 ## Currently Learning
 - Python
 - Git & GitHub
-- Data Structures (Soon)
+- Web development (front-end)
 
 ## Projects
 🌐 Personal Website
